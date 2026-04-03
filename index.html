@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="description" content="AK Jewellers Nirmal - Premium Gold, Diamond & Silver Jewellery. Trusted jewellery destination in Nirmal, Telangana." />
+  <meta name="keywords" content="gold jewellery nirmal, diamond jewellery, silver jewellery, AK jewellers, telangana jewellery" />
+  <title>AK Jewellers Nirmal | Gold • Diamond • Silver</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== PRELOADER ===== -->
+<div id="preloader">
+  <div class="preloader-inner">
+    <div class="ak-logo-anim">
+      <svg viewBox="0 0 100 100" width="80" height="80">
+        <circle cx="50" cy="50" r="45" fill="none" stroke="#C9A14A" stroke-width="3" stroke-dasharray="283" stroke-dashoffset="283" class="circle-anim"/>
+        <text x="50" y="58" text-anchor="middle" fill="#C9A14A" font-family="Cormorant Garamond" font-size="28" font-weight="700">AK</text>
+      </svg>
+    </div>
+    <p class="preloader-text">AK Jewellers</p>
+  </div>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header id="header">
+  <div class="header-inner">
+    <div class="header-logo">
+      <a href="#home">
+        <div class="logo-mark">
+          <svg viewBox="0 0 60 60" width="48" height="48">
+            <circle cx="30" cy="30" r="27" fill="none" stroke="#C9A14A" stroke-width="2.5"/>
+            <text x="30" y="37" text-anchor="middle" fill="#C9A14A" font-family="Cormorant Garamond" font-size="18" font-weight="700">AK</text>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">AK Jewellers</span>
+          <span class="logo-tagline">Nirmal</span>
+        </div>
+      </a>
+    </div>
+
+    <nav class="header-nav" id="mainNav">
+      <ul>
+        <li><a href="#categories" onclick="closeNav()">Collections</a></li>
+        <li><a href="#featured" onclick="closeNav()">Featured</a></li>
+        <li><a href="#arrivals" onclick="closeNav()">New Arrivals</a></li>
+        <li><a href="#rates" onclick="closeNav()">Live Rates</a></li>
+        <li><a href="#about" onclick="closeNav()">About</a></li>
+        <li><a href="#contact" onclick="closeNav()">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-icons">
+      <button class="icon-btn" title="Search" onclick="toggleSearch()">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <button class="icon-btn" title="Wishlist">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <span class="badge">0</span>
+      </button>
+      <button class="icon-btn" title="Cart">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      </button>
+      <button class="hamburger" id="hamburger" onclick="toggleNav()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Search Bar -->
+  <div class="search-bar" id="searchBar">
+    <input type="text" placeholder="Search gold rings, diamond necklaces, silver bangles..." />
+    <button>Search</button>
+  </div>
+</header>
+
+<!-- ===== HERO BANNER ===== -->
+<section id="home" class="hero">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=1600&q=80" alt="Luxury Jewellery" loading="eager" />
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">✦ New Collection 2025 ✦</div>
+    <h1 class="hero-title">Elegance That<br /><em>Lasts Forever</em></h1>
+    <p class="hero-sub">Discover Gold, Diamond & Silver Collections<br />Crafted with passion, worn with pride.</p>
+    <div class="hero-btns">
+      <a href="#arrivals" class="btn btn-gold">Shop Now</a>
+      <a href="https://wa.me/919281410305?text=Hi%2C%20I%20would%20like%20to%20book%20a%20video%20call%20consultation" class="btn btn-outline" target="_blank">📹 Book Video Call</a>
+    </div>
+    <div class="hero-trust">
+      <span>⭐ 4.8 Rating</span>
+      <span>•</span>
+      <span>58+ Happy Customers</span>
+      <span>•</span>
+      <span>BIS Hallmarked</span>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ===== LIVE RATES ===== -->
+<section id="rates" class="rates-section">
+  <div class="rates-wrapper">
+    <div class="rates-label">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#C9A14A" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      <span>Live Market Rates</span>
+      <span class="live-dot"></span>
+    </div>
+    <div class="rates-ticker">
+      <div class="rate-item">
+        <span class="metal-icon gold-icon">⬛</span>
+        <span class="metal-name">Gold 22K</span>
+        <span class="metal-rate" id="gold22Rate">₹6,580<small>/g</small></span>
+        <span class="rate-change up" id="gold22Change">▲ 0.4%</span>
+      </div>
+      <div class="rate-divider">|</div>
+      <div class="rate-item">
+        <span class="metal-icon gold-icon">⬛</span>
+        <span class="metal-name">Gold 24K</span>
+        <span class="metal-rate" id="gold24Rate">₹7,185<small>/g</small></span>
+        <span class="rate-change up" id="gold24Change">▲ 0.6%</span>
+      </div>
+      <div class="rate-divider">|</div>
+      <div class="rate-item">
+        <span class="metal-icon silver-icon">⬛</span>
+        <span class="metal-name">Silver</span>
+        <span class="metal-rate" id="silverRate">₹86<small>/g</small></span>
+        <span class="rate-change down" id="silverChange">▼ 0.2%</span>
+      </div>
+      <div class="rate-divider">|</div>
+      <div class="rate-item">
+        <span class="metal-icon platinum-icon">⬛</span>
+        <span class="metal-name">Platinum</span>
+        <span class="metal-rate" id="platRate">₹2,950<small>/g</small></span>
+        <span class="rate-change up" id="platChange">▲ 0.1%</span>
+      </div>
+    </div>
+    <div class="rates-note">*Indicative rates. Contact store for exact pricing.</div>
+  </div>
+</section>
+
+<!-- ===== CATEGORIES ===== -->
+<section id="categories" class="section categories-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Browse By</span>
+      <h2 class="section-title">Our Collections</h2>
+      <div class="title-ornament">✦</div>
+    </div>
+    <div class="categories-scroll">
+      <div class="cat-track">
+        <div class="cat-card">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1573408301185-9519f94e8f6e?w=400&q=80" alt="Gold Jewellery" loading="lazy" />
+          </div>
+          <span>Gold Jewellery</span>
+        </div>
+        <div class="cat-card">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1601821765780-754fa98637be?w=400&q=80" alt="Diamond Jewellery" loading="lazy" />
+          </div>
+          <span>Diamond Jewellery</span>
+        </div>
+        <div class="cat-card">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400&q=80" alt="Silver Jewellery" loading="lazy" />
+          </div>
+          <span>Silver Jewellery</span>
+        </div>
+        <div class="cat-card">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&q=80" alt="Rings" loading="lazy" />
+          </div>
+          <span>Rings</span>
+        </div>
+        <div class="cat-card">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=400&q=80" alt="Necklaces" loading="lazy" />
+          </div>
+          <span>Necklaces</span>
+        </div>
+        <div class="cat-card">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&q=80" alt="Earrings" loading="lazy" />
+          </div>
+          <span>Earrings</span>
+        </div>
+        <div class="cat-card">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1630019852942-f89202989a59?w=400&q=80" alt="Bangles" loading="lazy" />
+          </div>
+          <span>Bangles</span>
+        </div>
+        <div class="cat-card">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=400&q=80" alt="Pendants" loading="lazy" />
+          </div>
+          <span>Pendants</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURED COLLECTIONS ===== -->
+<section id="featured" class="section featured-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Handpicked For You</span>
+      <h2 class="section-title">Featured Collections</h2>
+      <div class="title-ornament">✦</div>
+    </div>
+    <div class="featured-grid">
+      <div class="feat-card feat-large" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1584302179602-e4c3d3fd629d?w=800&q=80" alt="Bridal Collection" loading="lazy" />
+        <div class="feat-overlay">
+          <div class="feat-info">
+            <span class="feat-badge">Most Popular</span>
+            <h3>Bridal Collection</h3>
+            <p>Complete bridal sets for your special day</p>
+            <a href="#arrivals" class="feat-btn">Explore →</a>
+          </div>
+        </div>
+      </div>
+      <div class="feat-card" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1506630448388-4e683c67ddb0?w=600&q=80" alt="Daily Wear" loading="lazy" />
+        <div class="feat-overlay">
+          <div class="feat-info">
+            <h3>Daily Wear</h3>
+            <p>Lightweight & elegant everyday pieces</p>
+            <a href="#arrivals" class="feat-btn">Explore →</a>
+          </div>
+        </div>
+      </div>
+      <div class="feat-card" data-aos="fade-up" data-aos-delay="150">
+        <img src="https://images.unsplash.com/photo-1561828995-aa79a2db86dd?w=600&q=80" alt="Festive Collection" loading="lazy" />
+        <div class="feat-overlay">
+          <div class="feat-info">
+            <span class="feat-badge">New 2025</span>
+            <h3>Festive Collection</h3>
+            <p>Designed for celebrations & occasions</p>
+            <a href="#arrivals" class="feat-btn">Explore →</a>
+          </div>
+        </div>
+      </div>
+      <div class="feat-card" data-aos="fade-up" data-aos-delay="200">
+        <img src="https://images.unsplash.com/photo-1634128221889-82ed6efebfc3?w=600&q=80" alt="Premium Designs" loading="lazy" />
+        <div class="feat-overlay">
+          <div class="feat-info">
+            <span class="feat-badge gold-badge">Premium</span>
+            <h3>Premium Designs</h3>
+            <p>Exclusive designs, limited availability</p>
+            <a href="#arrivals" class="feat-btn">Explore →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== OFFER BANNER ===== -->
+<section class="offer-banner">
+  <div class="offer-bg">
+    <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=1600&q=80" alt="Offer" loading="lazy" />
+    <div class="offer-overlay"></div>
+  </div>
+  <div class="offer-content">
+    <div class="offer-badge">🎉 Limited Time Offer</div>
+    <h2 class="offer-title">Flat 30% OFF<br /><span>on Making Charges</span></h2>
+    <p class="offer-sub">On all Gold & Diamond jewellery this festive season</p>
+    <div class="offer-countdown">
+      <div class="countdown-item"><span id="cdDays">05</span><small>Days</small></div>
+      <div class="countdown-sep">:</div>
+      <div class="countdown-item"><span id="cdHours">12</span><small>Hours</small></div>
+      <div class="countdown-sep">:</div>
+      <div class="countdown-item"><span id="cdMins">30</span><small>Mins</small></div>
+      <div class="countdown-sep">:</div>
+      <div class="countdown-item"><span id="cdSecs">00</span><small>Secs</small></div>
+    </div>
+    <a href="https://wa.me/919281410305?text=Hi%2C%20I%20want%20to%20avail%20the%2030%25%20off%20offer%20on%20making%20charges" class="btn btn-gold" target="_blank">Claim Offer on WhatsApp</a>
+  </div>
+</section>
+
+<!-- ===== NEW ARRIVALS ===== -->
+<section id="arrivals" class="section arrivals-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Just In</span>
+      <h2 class="section-title">New Arrivals</h2>
+      <div class="title-ornament">✦</div>
+    </div>
+
+    <div class="filter-tabs">
+      <button class="tab active" data-filter="all" onclick="filterProducts('all', this)">All</button>
+      <button class="tab" data-filter="gold" onclick="filterProducts('gold', this)">Gold</button>
+      <button class="tab" data-filter="diamond" onclick="filterProducts('diamond', this)">Diamond</button>
+      <button class="tab" data-filter="silver" onclick="filterProducts('silver', this)">Silver</button>
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+
+      <div class="product-card" data-cat="gold">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1573408301185-9519f94e8f6e?w=500&q=80" alt="Gold Necklace Set" loading="lazy" />
+          <div class="product-badges">
+            <span class="badge-new">New</span>
+          </div>
+          <div class="product-actions">
+            <button class="pact-btn" title="Wishlist">♡</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">Gold • Necklace</span>
+          <h4 class="product-name">Kundan Gold Necklace Set</h4>
+          <div class="product-price">
+            <span class="price-tag">Price on Request</span>
+          </div>
+          <a href="https://wa.me/919281410305?text=Hi%2C%20I'm%20interested%20in%20Kundan%20Gold%20Necklace%20Set" target="_blank" class="wa-btn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            WhatsApp Inquiry
+          </a>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="diamond">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1601821765780-754fa98637be?w=500&q=80" alt="Diamond Earrings" loading="lazy" />
+          <div class="product-badges">
+            <span class="badge-hot">Hot</span>
+          </div>
+          <div class="product-actions">
+            <button class="pact-btn" title="Wishlist">♡</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">Diamond • Earrings</span>
+          <h4 class="product-name">Solitaire Diamond Earrings</h4>
+          <div class="product-price">
+            <span class="price-tag">Price on Request</span>
+          </div>
+          <a href="https://wa.me/919281410305?text=Hi%2C%20I'm%20interested%20in%20Solitaire%20Diamond%20Earrings" target="_blank" class="wa-btn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            WhatsApp Inquiry
+          </a>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="gold">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=500&q=80" alt="Gold Ring" loading="lazy" />
+          <div class="product-badges">
+            <span class="badge-sale">30% OFF</span>
+          </div>
+          <div class="product-actions">
+            <button class="pact-btn" title="Wishlist">♡</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">Gold • Ring</span>
+          <h4 class="product-name">Classic Gold Band Ring</h4>
+          <div class="product-price">
+            <span class="price-tag">Price on Request</span>
+          </div>
+          <a href="https://wa.me/919281410305?text=Hi%2C%20I'm%20interested%20in%20Classic%20Gold%20Band%20Ring" target="_blank" class="wa-btn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            WhatsApp Inquiry
+          </a>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="silver">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=500&q=80" alt="Silver Anklet" loading="lazy" />
+          <div class="product-badges">
+            <span class="badge-new">New</span>
+          </div>
+          <div class="product-actions">
+            <button class="pact-btn" title="Wishlist">♡</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">Silver • Anklet</span>
+          <h4 class="product-name">Pure Silver Anklet Pair</h4>
+          <div class="product-price">
+            <span class="price-tag">Price on Request</span>
+          </div>
+          <a href="https://wa.me/919281410305?text=Hi%2C%20I'm%20interested%20in%20Pure%20Silver%20Anklet%20Pair" target="_blank" class="wa-btn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            WhatsApp Inquiry
+          </a>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="gold">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1630019852942-f89202989a59?w=500&q=80" alt="Gold Bangles" loading="lazy" />
+          <div class="product-badges">
+            <span class="badge-sale">30% OFF</span>
+          </div>
+          <div class="product-actions">
+            <button class="pact-btn" title="Wishlist">♡</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">Gold • Bangles</span>
+          <h4 class="product-name">Traditional Gold Bangles Set</h4>
+          <div class="product-price">
+            <span class="price-tag">Price on Request</span>
+          </div>
+          <a href="https://wa.me/919281410305?text=Hi%2C%20I'm%20interested%20in%20Traditional%20Gold%20Bangles%20Set" target="_blank" class="wa-btn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            WhatsApp Inquiry
+          </a>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="diamond">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=500&q=80" alt="Diamond Necklace" loading="lazy" />
+          <div class="product-badges">
+            <span class="badge-hot">Trending</span>
+          </div>
+          <div class="product-actions">
+            <button class="pact-btn" title="Wishlist">♡</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">Diamond • Necklace</span>
+          <h4 class="product-name">Tennis Diamond Necklace</h4>
+          <div class="product-price">
+            <span class="price-tag">Price on Request</span>
+          </div>
+          <a href="https://wa.me/919281410305?text=Hi%2C%20I'm%20interested%20in%20Tennis%20Diamond%20Necklace" target="_blank" class="wa-btn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            WhatsApp Inquiry
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="view-all-wrap">
+      <a href="https://wa.me/919281410305?text=Hi%2C%20please%20share%20your%20full%20jewellery%20catalogue" target="_blank" class="btn btn-outline">View Full Catalogue on WhatsApp →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BEST SELLERS ===== -->
+<section class="section bestsellers-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Customer Favourites</span>
+      <h2 class="section-title">Best Sellers</h2>
+      <div class="title-ornament">✦</div>
+    </div>
+    <div class="bestsellers-track">
+      <div class="bs-card">
+        <div class="bs-img">
+          <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&q=80" alt="Gold Earrings" loading="lazy" />
+          <span class="bs-badge">⭐ Best Seller</span>
+        </div>
+        <div class="bs-info">
+          <h4>Jhumka Gold Earrings</h4>
+          <p>Traditional South Indian design in 22K gold</p>
+          <a href="https://wa.me/919281410305?text=Hi%2C%20interested%20in%20Jhumka%20Gold%20Earrings" target="_blank" class="wa-btn small">Inquire →</a>
+        </div>
+      </div>
+      <div class="bs-card">
+        <div class="bs-img">
+          <img src="https://images.unsplash.com/photo-1584302179602-e4c3d3fd629d?w=400&q=80" alt="Bridal Set" loading="lazy" />
+          <span class="bs-badge sale">30% OFF</span>
+        </div>
+        <div class="bs-info">
+          <h4>Royal Bridal Set</h4>
+          <p>Complete set — necklace, earrings & maang tikka</p>
+          <a href="https://wa.me/919281410305?text=Hi%2C%20interested%20in%20Royal%20Bridal%20Set" target="_blank" class="wa-btn small">Inquire →</a>
+        </div>
+      </div>
+      <div class="bs-card">
+        <div class="bs-img">
+          <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=400&q=80" alt="Diamond Ring" loading="lazy" />
+          <span class="bs-badge">⭐ Best Seller</span>
+        </div>
+        <div class="bs-info">
+          <h4>Solitaire Diamond Ring</h4>
+          <p>Premium certified solitaire in 18K white gold</p>
+          <a href="https://wa.me/919281410305?text=Hi%2C%20interested%20in%20Solitaire%20Diamond%20Ring" target="_blank" class="wa-btn small">Inquire →</a>
+        </div>
+      </div>
+      <div class="bs-card">
+        <div class="bs-img">
+          <img src="https://images.unsplash.com/photo-1634128221889-82ed6efebfc3?w=400&q=80" alt="Silver Bracelet" loading="lazy" />
+        </div>
+        <div class="bs-info">
+          <h4>Pure Silver Bracelet</h4>
+          <p>Handcrafted 925 sterling silver with stone accents</p>
+          <a href="https://wa.me/919281410305?text=Hi%2C%20interested%20in%20Pure%20Silver%20Bracelet" target="_blank" class="wa-btn small">Inquire →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY US ===== -->
+<section class="why-us-section section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Why Choose Us</span>
+      <h2 class="section-title">The AK Promise</h2>
+      <div class="title-ornament">✦</div>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">🏅</div>
+        <h4>BIS Hallmarked</h4>
+        <p>All gold jewellery carries official BIS hallmark certification guaranteeing purity.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">💎</div>
+        <h4>Certified Diamonds</h4>
+        <p>Every diamond comes with an authenticity certificate from reputed labs.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🔄</div>
+        <h4>Easy Exchange</h4>
+        <p>Hassle-free gold exchange policy. Upgrade your old jewellery anytime.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">📦</div>
+        <h4>Safe Packaging</h4>
+        <p>Premium gift packaging with every purchase. Perfect for gifting occasions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section about-section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-imgs">
+        <div class="about-img-main">
+          <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600&q=80" alt="About AK Jewellers" loading="lazy" />
+        </div>
+        <div class="about-img-accent">
+          <img src="https://images.unsplash.com/photo-1573408301185-9519f94e8f6e?w=400&q=80" alt="Gold Jewellery" loading="lazy" />
+        </div>
+        <div class="about-stat-card">
+          <span class="stat-num">15+</span>
+          <span class="stat-label">Years of Trust</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <span class="section-eyebrow">Our Story</span>
+        <h2 class="section-title" style="text-align:left;margin:0.5rem 0 1.5rem">Nirmal's Trusted<br /><em>Jewellery Destination</em></h2>
+        <p class="about-desc">For over a decade, AK Jewellers Nirmal has been the trusted choice for premium gold, diamond and silver jewellery in the heart of Nirmal, Telangana.</p>
+        <p class="about-desc">We pride ourselves on offering authentic, BIS hallmarked jewellery with transparent pricing. From bridal sets to daily wear, every piece is crafted to tell your story — with elegance that lasts forever.</p>
+        <div class="about-highlights">
+          <div class="ah-item"><span>✓</span> BIS Certified Gold</div>
+          <div class="ah-item"><span>✓</span> Certified Diamonds</div>
+          <div class="ah-item"><span>✓</span> 58+ Happy Customers</div>
+          <div class="ah-item"><span>✓</span> Custom Orders Welcome</div>
+        </div>
+        <a href="https://wa.me/919281410305" target="_blank" class="btn btn-gold">Talk to Us on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section class="section reviews-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">What Customers Say</span>
+      <h2 class="section-title">Reviews</h2>
+      <div class="title-ornament">✦</div>
+      <div class="overall-rating">
+        <div class="stars">★★★★★</div>
+        <span class="rating-num">4.8</span>
+        <span class="rating-count">/ 5 · 58 Reviews</span>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar">P</div>
+          <div>
+            <h5>Priya Reddy</h5>
+            <div class="review-stars">★★★★★</div>
+          </div>
+        </div>
+        <p class="review-text">"Got my bridal gold set from AK Jewellers. The quality is exceptional and the designs are so beautiful! Very transparent in pricing. Highly recommend to everyone in Nirmal."</p>
+        <span class="review-date">March 2025</span>
+      </div>
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar">S</div>
+          <div>
+            <h5>Sameera Khan</h5>
+            <div class="review-stars">★★★★★</div>
+          </div>
+        </div>
+        <p class="review-text">"Amazing collection of diamond earrings! The staff was very helpful in explaining the certification. My diamond ring is exactly what I dreamed of. Will definitely come back!"</p>
+        <span class="review-date">February 2025</span>
+      </div>
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar">R</div>
+          <div>
+            <h5>Ramesh Naik</h5>
+            <div class="review-stars">★★★★★</div>
+          </div>
+        </div>
+        <p class="review-text">"Best jewellery shop in Nirmal, no doubt. Got silver jewellery for my daughter's wedding. Pure quality, great packaging, and the staff treated us like family. 100% trustworthy."</p>
+        <span class="review-date">January 2025</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INSTAGRAM ===== -->
+<section class="insta-section section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Follow Us</span>
+      <h2 class="section-title">@akgoldanddiamonds_nirmal</h2>
+      <div class="title-ornament">✦</div>
+    </div>
+    <div class="insta-grid">
+      <a href="https://instagram.com/akgoldanddiamonds_nirmal" target="_blank" class="insta-item">
+        <img src="https://images.unsplash.com/photo-1573408301185-9519f94e8f6e?w=300&q=80" alt="Instagram" loading="lazy" />
+        <div class="insta-overlay"><svg viewBox="0 0 24 24" width="28" height="28" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+      </a>
+      <a href="https://instagram.com/akgoldanddiamonds_nirmal" target="_blank" class="insta-item">
+        <img src="https://images.unsplash.com/photo-1601821765780-754fa98637be?w=300&q=80" alt="Instagram" loading="lazy" />
+        <div class="insta-overlay"><svg viewBox="0 0 24 24" width="28" height="28" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+      </a>
+      <a href="https://instagram.com/akgoldanddiamonds_nirmal" target="_blank" class="insta-item">
+        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=300&q=80" alt="Instagram" loading="lazy" />
+        <div class="insta-overlay"><svg viewBox="0 0 24 24" width="28" height="28" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+      </a>
+      <a href="https://instagram.com/akgoldanddiamonds_nirmal" target="_blank" class="insta-item">
+        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=300&q=80" alt="Instagram" loading="lazy" />
+        <div class="insta-overlay"><svg viewBox="0 0 24 24" width="28" height="28" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+      </a>
+      <a href="https://instagram.com/akgoldanddiamonds_nirmal" target="_blank" class="insta-item insta-hide-mobile">
+        <img src="https://images.unsplash.com/photo-1630019852942-f89202989a59?w=300&q=80" alt="Instagram" loading="lazy" />
+        <div class="insta-overlay"><svg viewBox="0 0 24 24" width="28" height="28" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+      </a>
+      <a href="https://instagram.com/akgoldanddiamonds_nirmal" target="_blank" class="insta-item insta-hide-mobile">
+        <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=300&q=80" alt="Instagram" loading="lazy" />
+        <div class="insta-overlay"><svg viewBox="0 0 24 24" width="28" height="28" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+      </a>
+    </div>
+    <div class="insta-follow">
+      <a href="https://instagram.com/akgoldanddiamonds_nirmal" target="_blank" class="btn btn-outline">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" style="margin-right:8px"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        Follow on Instagram
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section contact-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Find Us</span>
+      <h2 class="section-title">Visit Our Store</h2>
+      <div class="title-ornament">✦</div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-card">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>Address</h4>
+            <p>Old Bus Stand Road, Pinjari Gutta,<br />Nirmal, Telangana 504106</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>Phone</h4>
+            <p>+91 92814 10305</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <h4>Store Hours</h4>
+            <p>Mon – Sat: 10:00 AM – 8:30 PM<br />Sunday: 11:00 AM – 6:00 PM</p>
+          </div>
+        </div>
+        <div class="contact-btns">
+          <a href="tel:+919281410305" class="btn btn-gold">📞 Call Now</a>
+          <a href="https://wa.me/919281410305" target="_blank" class="btn btn-wa">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            WhatsApp
+          </a>
+          <a href="https://maps.google.com/?q=Pinjari+Gutta+Nirmal+Telangana" target="_blank" class="btn btn-outline">🗺️ Get Directions</a>
+        </div>
+      </div>
+      <div class="contact-map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3785.0!2d78.345!3d19.097!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sOld+Bus+Stand+Road+Nirmal+Telangana!5e0!3m2!1sen!2sin!4v1"
+          width="100%" height="300" style="border:0;border-radius:16px;filter:grayscale(20%) contrast(1.1);"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="AK Jewellers Location">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <svg viewBox="0 0 60 60" width="52" height="52">
+              <circle cx="30" cy="30" r="27" fill="none" stroke="#C9A14A" stroke-width="2"/>
+              <text x="30" y="37" text-anchor="middle" fill="#C9A14A" font-family="Cormorant Garamond" font-size="18" font-weight="700">AK</text>
+            </svg>
+            <div>
+              <span class="footer-logo-name">AK Jewellers</span>
+              <span class="footer-logo-loc">Nirmal</span>
+            </div>
+          </div>
+          <p class="footer-desc">Trusted jewellery destination in Nirmal, Telangana. Premium Gold, Diamond & Silver collections with BIS hallmark certification.</p>
+          <div class="footer-socials">
+            <a href="https://instagram.com/akgoldanddiamonds_nirmal" target="_blank" title="Instagram">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://wa.me/919281410305" target="_blank" title="WhatsApp">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#categories">Collections</a></li>
+            <li><a href="#featured">Featured</a></li>
+            <li><a href="#arrivals">New Arrivals</a></li>
+            <li><a href="#rates">Live Rates</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h5>Collections</h5>
+          <ul>
+            <li><a href="#">Gold Jewellery</a></li>
+            <li><a href="#">Diamond Jewellery</a></li>
+            <li><a href="#">Silver Jewellery</a></li>
+            <li><a href="#">Bridal Sets</a></li>
+            <li><a href="#">Rings & Bangles</a></li>
+            <li><a href="#">Earrings</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h5>Contact Us</h5>
+          <p>📍 Old Bus Stand Road, Pinjari Gutta, Nirmal, Telangana 504106</p>
+          <p>📞 <a href="tel:+919281410305">+91 92814 10305</a></p>
+          <p>📸 <a href="https://instagram.com/akgoldanddiamonds_nirmal" target="_blank">@akgoldanddiamonds_nirmal</a></p>
+          <div class="footer-tags">
+            <span>Gold</span><span>Diamond</span><span>Silver</span><span>Platinum</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2025 AK Jewellers Nirmal. All rights reserved. · Designed by <a href="https://idesign4u.in" target="_blank">iDesign4U</a></p>
+      <p class="footer-tagline">Gold • Diamond • Silver</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== FLOATING BUTTONS ===== -->
+<div class="floating-btns">
+  <a href="https://wa.me/919281410305?text=Hi%2C%20I%20visited%20your%20website%20and%20want%20to%20inquire%20about%20jewellery" target="_blank" class="float-btn float-wa" title="WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+    <span class="float-label">Chat</span>
+  </a>
+  <a href="tel:+919281410305" class="float-btn float-call" title="Call Us">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="white"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    <span class="float-label">Call</span>
+  </a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
